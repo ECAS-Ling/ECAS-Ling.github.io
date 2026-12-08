@@ -7,7 +7,7 @@ author_profile: true
 <center>
 <br>
 
-<img src="../../images/picture/cecas_2026.png">
+<img src="../../images/picture/cecas_2026.jpg">
     <figcaption>
         Shidi Tang, Shun Li, Yuanhang Li, Anhun Tian and Dr. Ming Ling participated CECAS 2026 conference
         <br>
