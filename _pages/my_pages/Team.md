@@ -84,6 +84,28 @@ author_profile: true
 
 <div class="row">
     <div class="member">
+        <img src="..\..\images\picture\personal\junhao.jpg" alt="">
+        <div class="member-info">
+            <h3>Xiang Ji<br>张竣昊</h3>
+            <p>
+                TBD<br>
+                2026 Fall<br>
+            </p>
+        </div>
+    </div>
+    <div class="member">
+        <img src="..\..\images\picture\personal\minghao.jpg" alt="">
+        <div class="member-info">
+            <h3>Xiang Ji<br>唐明浩</h3>
+            <p>
+                TBD<br>
+                2026 Fall<br>
+            </p>
+        </div>
+    </div>
+</div>
+<div class="row">
+        <div class="member">
         <img src="..\..\images\picture\personal\jixiang.jpg" alt="">
         <div class="member-info">
             <h3>Xiang Ji<br>姬翔</h3>
@@ -94,15 +116,24 @@ author_profile: true
         </div>
     </div>
     <div class="member">
+        <img src="..\..\images\picture\personal\jixiang.jpg" alt="">
+        <div class="member-info">
+            <h3>Xiang Ji<br>姬翔</h3>
+            <p>
+                Quantitative Analysis<br>
+                2025 Fall<br>
+            </p>
+        </div>
+    </div>
+</div>
+<div class="row">
+    <div class="member">
         <img src="..\..\images\picture\personal\lishun.jpg" alt="">
         <div class="member-info">
             <h3>Shun Li<br>李顺</h3>
             <p>RISC-V<br>2024 Fall</p>
         </div>
     </div>
-</div>
-
-<div class="row">
     <div class="member">
         <img src="..\..\images\picture\personal\tangshidi.jpg" alt="">
         <div class="member-info">
@@ -114,6 +145,8 @@ author_profile: true
             </p>
         </div>
     </div>
+</div>
+<div class="row">
         <div class="member">
         <img src="..\..\images\picture\personal\liuqi.bmp" alt="">
         <div class="member-info">
@@ -135,56 +168,51 @@ author_profile: true
 
 <div class="row">
     <div class="member">
-        <img src="..\..\images\picture\personal\zhangchuanzhao.jpg" alt="">
+        <img src="..\..\images\picture\personal\wenlie.jpg" alt="">
         <div class="member-info">
-            <h3>Chuanzhao Zhang<br>张传照</h3>
-            <p>
-                Vina<br>
-                2023 Fall
-            </p>
+            <h3>Yuanming Fu<br>许炆列</h3>
+            <p>RISC-V<br>2026 Fall</p>
         </div>
     </div>
     <div class="member">
-        <img src="..\..\images\picture\personal\zhengpengwei.jpg" alt="">
+        <img src="..\..\images\picture\personal\weicheng.jpg" alt="">
         <div class="member-info">
-            <h3>Pengwei Zheng<br>郑鹏威</h3>
-            <p>
-                Vina<br>
-                2023 Fall
-            </p>
+            <h3>Jiakun Chen<br>李伟成</h3>
+            <p>RISC-V<br>2026 Fall</p>
         </div>
     </div>
 </div>
 
 <div class="row">
     <div class="member">
-        <img src="..\..\images\picture\personal\shaoyi.jpg" alt="">
+        <img src="..\..\images\picture\personal\zhengyang.jpg" alt="">
         <div class="member-info">
-            <h3>Yi Shao<br>邵毅</h3>
-            <p>
-                Quantitative Analysis<br>
-                2023 Fall
-            </p>
+            <h3>Yuanming Fu<br>尤正阳</h3>
+            <p>RISC-V<br>2026 Fall</p>
         </div>
     </div>
     <div class="member">
-        <img src="..\..\images\picture\personal\liuyuhan.jpg" alt="">
+        <img src="..\..\images\picture\personal\antong.jpg" alt="">
         <div class="member-info">
-            <h3>Yuhan Liu<br>刘宇寒</h3>
-            <p>
-                Quantitative Analysis<br>
-                2023 Fall
-            </p>
+            <h3>Jiakun Chen<br>梅章安彤</h3>
+            <p>RISC-V<br>2026 Fall</p>
         </div>
     </div>
 </div>
 
 <div class="row">
     <div class="member">
-        <img src="..\..\images\picture\personal\wangrui.jpg" alt="">
+        <img src="..\..\images\picture\personal\shuoyin.jpg" alt="">
         <div class="member-info">
-            <h3>Rui Wang<br>王锐</h3>
-            <p>RISC-V<br>2023 Fall</p>
+            <h3>Yuanming Fu<br>陈硕颖</h3>
+            <p>RISC-V<br>2026 Fall</p>
+        </div>
+    </div>
+    <div class="member">
+        <img src="..\..\images\picture\personal\siyu.jpg" alt="">
+        <div class="member-info">
+            <h3>Jiakun Chen<br>卢思钰</h3>
+            <p>RISC-V<br>2026 Fall</p>
         </div>
     </div>
 </div>
@@ -259,13 +287,13 @@ author_profile: true
 <h1>Research Assistant</h1>
 
 <div class="row">
-    <div class="member">
+    <!-- <div class="member">
         <img src="..\..\images\picture\personal\huangzehua.jpg" alt="">
         <div class="member-info">
             <h3>Zehua Huang<br>黄泽华</h3>
             <p>RISC-V<br>2023-2024</p>
         </div>
-    </div>
+    </div> -->
     <div class="member">
         <img src="..\..\images\picture\personal\chenruiqi.jpg" alt="">
         <div class="member-info">
@@ -279,9 +307,64 @@ author_profile: true
     </div>
 </div>
 
-<h1>Graduated Students (Since 2024)</h1>
+<h1>Graduated Students (Since 2026)</h1>
 
 
+<div class="row">
+    <div class="member">
+        <img src="..\..\images\picture\personal\zhangchuanzhao.jpg" alt="">
+        <div class="member-info">
+            <h3>Chuanzhao Zhang<br>张传照</h3>
+            <p>
+                Vina<br>
+                2023 Fall
+            </p>
+        </div>
+    </div>
+    <div class="member">
+        <img src="..\..\images\picture\personal\zhengpengwei.jpg" alt="">
+        <div class="member-info">
+            <h3>Pengwei Zheng<br>郑鹏威</h3>
+            <p>
+                Vina<br>
+                2023 Fall
+            </p>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <div class="member">
+        <img src="..\..\images\picture\personal\shaoyi.jpg" alt="">
+        <div class="member-info">
+            <h3>Yi Shao<br>邵毅</h3>
+            <p>
+                Quantitative Analysis<br>
+                2023 Fall
+            </p>
+        </div>
+    </div>
+    <div class="member">
+        <img src="..\..\images\picture\personal\liuyuhan.jpg" alt="">
+        <div class="member-info">
+            <h3>Yuhan Liu<br>刘宇寒</h3>
+            <p>
+                Quantitative Analysis<br>
+                2023 Fall
+            </p>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <div class="member">
+        <img src="..\..\images\picture\personal\wangrui.jpg" alt="">
+        <div class="member-info">
+            <h3>Rui Wang<br>王锐</h3>
+            <p>RISC-V<br>2023 Fall</p>
+        </div>
+    </div>
+</div>
 
 <div class="row">
     <div class="member">

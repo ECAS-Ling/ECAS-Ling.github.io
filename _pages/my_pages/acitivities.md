@@ -7,6 +7,14 @@ author_profile: true
 <center>
 <br>
 
+<img src="../../images/picture/cecas_2026.png">
+    <figcaption>
+        Shidi Tang, Shun Li, Yuanhang Li, Anhun Tian and Dr. Ming Ling participated CECAS 2026 conference
+        <br>
+        2026.12.5
+    </figcaption>
+<br>
+
 <img src="../../images/picture/bruno_visiting_seu.png">
     <figcaption>
         Prof. Bruno da Silva from VUB visiting our group ECAS at SEU
