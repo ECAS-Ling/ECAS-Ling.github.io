@@ -105,16 +105,6 @@ author_profile: true
     </div>
 </div>
 <div class="row">
-        <div class="member">
-        <img src="..\..\images\picture\personal\jixiang.jpg" alt="">
-        <div class="member-info">
-            <h3>Xiang Ji<br>姬翔</h3>
-            <p>
-                Quantitative Analysis<br>
-                2025 Fall<br>
-            </p>
-        </div>
-    </div>
     <div class="member">
         <img src="..\..\images\picture\personal\jixiang.jpg" alt="">
         <div class="member-info">
@@ -125,13 +115,20 @@ author_profile: true
             </p>
         </div>
     </div>
-</div>
-<div class="row">
     <div class="member">
         <img src="..\..\images\picture\personal\lishun.jpg" alt="">
         <div class="member-info">
             <h3>Shun Li<br>李顺</h3>
             <p>RISC-V<br>2024 Fall</p>
+        </div>
+    </div>
+</div>
+<div class="row">
+    <div class="member">
+        <img src="..\..\images\picture\personal\liuqi.bmp" alt="">
+        <div class="member-info">
+            <h3>Qi Liu<br>刘琪</h3>
+            <p>EDA<br>2021 Fall</p>
         </div>
     </div>
     <div class="member">
@@ -146,15 +143,7 @@ author_profile: true
         </div>
     </div>
 </div>
-<div class="row">
-        <div class="member">
-        <img src="..\..\images\picture\personal\liuqi.bmp" alt="">
-        <div class="member-info">
-            <h3>Qi Liu<br>刘琪</h3>
-            <p>EDA<br>2021 Fall</p>
-        </div>
-    </div>
-</div>
+
 
 
 
