@@ -86,7 +86,7 @@ author_profile: true
     <div class="member">
         <img src="..\..\images\picture\personal\junhao.jpg" alt="">
         <div class="member-info">
-            <h3>Xiang Ji<br>张竣昊</h3>
+            <h3>Junhao Zhang<br>张竣昊</h3>
             <p>
                 TBD<br>
                 2026 Fall<br>
@@ -96,7 +96,7 @@ author_profile: true
     <div class="member">
         <img src="..\..\images\picture\personal\minghao.jpg" alt="">
         <div class="member-info">
-            <h3>Xiang Ji<br>唐明浩</h3>
+            <h3>Minghao Tang<br>唐明浩</h3>
             <p>
                 TBD<br>
                 2026 Fall<br>
@@ -159,14 +159,14 @@ author_profile: true
     <div class="member">
         <img src="..\..\images\picture\personal\wenlie.jpg" alt="">
         <div class="member-info">
-            <h3>Yuanming Fu<br>许炆列</h3>
+            <h3>Wenlie Xu<br>许炆列</h3>
             <p>RISC-V<br>2026 Fall</p>
         </div>
     </div>
     <div class="member">
         <img src="..\..\images\picture\personal\weicheng.jpg" alt="">
         <div class="member-info">
-            <h3>Jiakun Chen<br>李伟成</h3>
+            <h3>Weicheng Li<br>李伟成</h3>
             <p>RISC-V<br>2026 Fall</p>
         </div>
     </div>
@@ -176,14 +176,14 @@ author_profile: true
     <div class="member">
         <img src="..\..\images\picture\personal\zhengyang.jpg" alt="">
         <div class="member-info">
-            <h3>Yuanming Fu<br>尤正阳</h3>
+            <h3>Zhengyang You<br>尤正阳</h3>
             <p>RISC-V<br>2026 Fall</p>
         </div>
     </div>
     <div class="member">
         <img src="..\..\images\picture\personal\antong.jpg" alt="">
         <div class="member-info">
-            <h3>Jiakun Chen<br>梅章安彤</h3>
+            <h3>Zhangantong Mei<br>梅章安彤</h3>
             <p>RISC-V<br>2026 Fall</p>
         </div>
     </div>
@@ -191,16 +191,16 @@ author_profile: true
 
 <div class="row">
     <div class="member">
-        <img src="..\..\images\picture\personal\shuoyin.jpg" alt="">
+        <img src="..\..\images\picture\personal\shuoying.jpg" alt="">
         <div class="member-info">
-            <h3>Yuanming Fu<br>陈硕颖</h3>
+            <h3>Shuoying Chen<br>陈硕颖</h3>
             <p>RISC-V<br>2026 Fall</p>
         </div>
     </div>
     <div class="member">
         <img src="..\..\images\picture\personal\siyu.jpg" alt="">
         <div class="member-info">
-            <h3>Jiakun Chen<br>卢思钰</h3>
+            <h3>Siyu Lu<br>卢思钰</h3>
             <p>RISC-V<br>2026 Fall</p>
         </div>
     </div>
